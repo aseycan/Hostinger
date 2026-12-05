@@ -1,28 +1,26 @@
 <div align="center">
 
-# 🚀 Hostinger – Best Discount with Referral Coupon
+# 🚀 Hostinger – Extra 20% Off with Referral Code `CHEFIM`
 
-[![Discount](https://img.shields.io/badge/Discount-Up%20to%2079%25%20OFF-673de6?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
-[![Coupon](https://img.shields.io/badge/Coupon%20Code-CHEFIM-success?style=for-the-badge&logo=tag&logoColor=white)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
-[![Money Back](https://img.shields.io/badge/Money%20Back-30%20Days-blue?style=for-the-badge&logo=shield&logoColor=white)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
-[![Uptime](https://img.shields.io/badge/Uptime-99.9%25-brightgreen?style=for-the-badge)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
-
-<br/>
-
-> **Get the best Hostinger price using the official referral coupon `CHEFIM`.**  
-> Works on all annual plans — no tricks, no hidden fees.
+[![Extra Discount](https://img.shields.io/badge/Referral-Extra%2020%25%20OFF-673de6?style=for-the-badge&logo=hostinger&logoColor=white)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
+[![Code](https://img.shields.io/badge/Referral%20Code-CHEFIM-success?style=for-the-badge&logo=tag&logoColor=white)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
+[![Money Back](https://img.shields.io/badge/Money%20Back-30%20Days-blue?style=for-the-badge&logo=shield&logoColor=white)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
 
 <br/>
 
-[![Go to Hostinger](https://img.shields.io/badge/%F0%9F%9B%92%20Get%20Discounted%20Hosting%20Now-673de6?style=for-the-badge&labelColor=4f2db2)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
+> **Disclosure:** this is my personal Hostinger referral link. If you buy through it, you get an extra discount and I get a referral reward — at no extra cost to you.
 
-🌐 **Also visit:** [chefim.com](https://chefim.com) — full referral page in 8 languages
+<br/>
+
+[![Go to Hostinger](https://img.shields.io/badge/%F0%9F%9B%92%20Get%20Discounted%20Hosting%20Now-673de6?style=for-the-badge&labelColor=4f2db2)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
+
+🌐 **Also visit:** [chefim.com](https://chefim.com) — referral page in 8 languages
 
 </div>
 
 ---
 
-## 🎁 Your Coupon Code
+## 🎁 Referral Code
 
 <div align="center">
 
@@ -30,24 +28,27 @@
 CHEFIM
 ```
 
-**Copy this code → Paste at Hostinger checkout → Get extra discount ✅**
-
 </div>
 
-> 💡 **Tip:** The discount usually applies automatically when you use the referral link. If not, enter `CHEFIM` manually at the payment step.
+> 💡 **Tip:** Open Hostinger through the referral link — the discount is applied automatically and the price cards show **"Referral code applied"**.
+> 🇹🇷 Turkish visitors: [hostinger.com/tr?REFERRALCODE=CHEFIM](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
 
 ---
 
-## 💰 How Much Can You Save?
+## 💰 How Much Do You Save?
 
-| Plan | Regular Price | With Coupon | Savings |
-|------|:---:|:---:|:---:|
-| **Single Shared** | ~$9.99/mo | ~$2.99/mo | **70% OFF** |
-| **Premium Shared** | ~$11.99/mo | ~$3.99/mo | **67% OFF** |
-| **Business Shared** | ~$15.99/mo | ~$5.99/mo | **63% OFF** |
-| **Cloud Startup** | ~$24.99/mo | ~$9.99/mo | **60% OFF** |
+The referral link takes **about 20% off on top of Hostinger's current sale price**.
 
-> ✅ Prices apply to **annual plans**. Monthly plans are excluded from the referral discount.
+Example — checked on **5 Dec 2026**, Turkish store, 48-month term, price per month:
+
+| Plan | Without referral | With `CHEFIM` |
+|------|:---:|:---:|
+| **Single** | 55.99 ₺ | **44.79 ₺** |
+| **Premium** | 79.99 ₺ | **63.99 ₺** |
+| **Unlimited** | 99.99 ₺ | **79.99 ₺** |
+| **Cloud Startup** | 368.99 ₺ | **295.19 ₺** |
+
+> ⚠️ Prices, plan names and campaigns change often and differ by country. Always check the final price on Hostinger's checkout page.
 
 ---
 
@@ -55,33 +56,32 @@ CHEFIM
 
 | Feature | Details |
 |---------|---------|
-| 🚀 **Performance** | LiteSpeed web server — faster than Apache/Nginx |
-| 🌍 **Global Coverage** | 178+ countries, data centers worldwide |
-| 🔒 **Free SSL** | Let's Encrypt SSL included on all plans |
-| 📧 **Free Email** | Professional email hosting included |
+| 🚀 **Performance** | LiteSpeed web server, CDN included |
+| 🔒 **Free SSL** | SSL included on all plans |
+| 📧 **Email** | Free mailbox(es) included with hosting plans |
 | 💬 **24/7 Support** | Live chat support around the clock |
-| 🔄 **Money-Back** | 30-day full refund guarantee |
-| 🤖 **AI Tools** | Built-in AI website builder & assistant |
-| 👥 **Users** | 3 million+ satisfied customers since 2004 |
+| 🔄 **Money-Back** | 30-day refund guarantee |
+| 🤖 **AI Tools** | Built-in AI website builder |
+| 🏢 **Experience** | Operating since 2004, millions of customers worldwide |
 
 ---
 
 ## 📋 How to Apply the Discount (3 Steps)
 
 ```
-Step 1 ──► Click the referral link below
-           https://www.hostinger.com/tr?REFERRALCODE=CHEFIM
+Step 1 ──► Open the referral link
+           https://www.hostinger.com/?REFERRALCODE=CHEFIM
 
-Step 2 ──► Choose your plan (Premium or Business recommended)
-           Add it to your cart
+Step 2 ──► Pick the plan that fits your needs
+           Check the card says "Referral code applied"
 
-Step 3 ──► At checkout, enter coupon code: CHEFIM
-           Discount applies instantly ✅
+Step 3 ──► Complete checkout
+           If the discount is missing, enter CHEFIM in the coupon field
 ```
 
 <div align="center">
 
-[![Start Now](https://img.shields.io/badge/%E2%9E%A4%20Start%20Step%201%20%E2%80%93%20Open%20Hostinger%20Now-673de6?style=for-the-badge&labelColor=4f2db2)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
+[![Start Now](https://img.shields.io/badge/%E2%9E%A4%20Start%20Step%201%20%E2%80%93%20Open%20Hostinger%20Now-673de6?style=for-the-badge&labelColor=4f2db2)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
 
 </div>
 
@@ -90,40 +90,40 @@ Step 3 ──► At checkout, enter coupon code: CHEFIM
 ## ❓ FAQ
 
 <details>
-<summary><b>Is this coupon valid on all plans?</b></summary>
+<summary><b>Which plans does it work on?</b></summary>
 <br>
-Yes — on <strong>annual plans</strong> (Premium, Business, Cloud and above). Monthly plans are excluded. For the best savings, always go annual.
+Plans included in Hostinger's referral program (web hosting such as Single, Premium, Unlimited and Cloud, among others). Longer billing periods give the lowest monthly price.
 </details>
 
 <details>
 <summary><b>Why use this link instead of going directly to Hostinger?</b></summary>
 <br>
-This referral link has an <strong>exclusive extra discount</strong> attached to it. Visiting Hostinger directly will not give you the same price. The coupon code <code>CHEFIM</code> is tied specifically to this referral.
+The referral link adds roughly <strong>20% off on top of the sale price</strong>. Going to Hostinger directly does not apply this extra discount.
 </details>
 
 <details>
 <summary><b>Does the discount apply automatically?</b></summary>
 <br>
-Usually <strong>yes</strong> — when you arrive via the referral link, the discount is pre-applied. If for any reason it isn't, manually enter <code>CHEFIM</code> in the coupon field at checkout.
+Yes, when you arrive via the referral link the price cards show <strong>"Referral code applied"</strong>. If not, enter <code>CHEFIM</code> in the coupon field at checkout.
 </details>
 
 <details>
 <summary><b>Is Hostinger reliable?</b></summary>
 <br>
-Absolutely. Hostinger has been operating since <strong>2004</strong>, serves <strong>3 million+ customers</strong> in <strong>178+ countries</strong>, and maintains a <strong>99.9% uptime SLA</strong>.
+Hostinger has been operating since <strong>2004</strong> and serves millions of customers worldwide.
 </details>
 
 <details>
 <summary><b>What if I'm not satisfied?</b></summary>
 <br>
-Hostinger offers a <strong>30-day money-back guarantee</strong>. If you're not happy within the first 30 days, you get a full refund — no questions asked.
+Hostinger offers a <strong>30-day money-back guarantee</strong>. See Hostinger's refund policy for details.
 </details>
 
 ---
 
 ## 🌍 Available in 8 Languages
 
-The full promotional page at **[chefim.com](https://chefim.com)** auto-detects your browser language and displays in:
+**[chefim.com](https://chefim.com)** auto-detects your browser language:
 
 🇹🇷 Turkish &nbsp;|&nbsp; 🇬🇧 English &nbsp;|&nbsp; 🇪🇸 Spanish &nbsp;|&nbsp; 🇧🇷 Portuguese &nbsp;|&nbsp; 🇫🇷 French &nbsp;|&nbsp; 🇩🇪 German &nbsp;|&nbsp; 🇷🇺 Russian &nbsp;|&nbsp; 🇮🇩 Indonesian
 
@@ -131,17 +131,17 @@ The full promotional page at **[chefim.com](https://chefim.com)** auto-detects y
 
 <div align="center">
 
-## 🎯 Ready? Grab Your Discount!
+## 🎯 Ready?
 
-[![Get Hosting](https://img.shields.io/badge/%F0%9F%9B%92%20Get%20Discounted%20Hostinger%20Hosting-673de6?style=for-the-badge&labelColor=4f2db2&color=673de6)](https://www.hostinger.com/tr?REFERRALCODE=CHEFIM)
+[![Get Hosting](https://img.shields.io/badge/%F0%9F%9B%92%20Get%20Discounted%20Hostinger%20Hosting-673de6?style=for-the-badge&labelColor=4f2db2&color=673de6)](https://www.hostinger.com/?REFERRALCODE=CHEFIM)
 
-**Coupon:** `CHEFIM` &nbsp;·&nbsp; **Guarantee:** 30-day money back &nbsp;·&nbsp; **Support:** 24/7 live chat
+**Code:** `CHEFIM` &nbsp;·&nbsp; **Guarantee:** 30-day money back &nbsp;·&nbsp; **Support:** 24/7 live chat
 
 <br/>
 
 ---
 
-*This is not Hostinger's official website. This is a referral (affiliate) promotional page.*  
+*This is not Hostinger's official website. This is a personal referral (affiliate) page.*  
 *Official site: [hostinger.com](https://www.hostinger.com)*
 
 </div>
